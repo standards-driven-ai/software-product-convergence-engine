@@ -14,7 +14,7 @@ related_records:
 
 ## Applies To
 
-The reproducibility check this engine adds to the guardrail battery on a use case it writes or takes in (`guideline:use-cases` § The Checks): a model-run check that the use case is precise enough for independent readers to derive the same behaviour. The session producing the use case carries it out; the two readers are agents, paired on different models as the kernel's `guardrail:explain-back` pairs its readers. What it costs and misses is still open: `backlog:reproducibility-check-method`. Why: `decision:2026-11-27-a-use-case-is-precise-enough-to-reproduce-its-behaviour`.
+The reproducibility check this engine adds to the guardrail battery on a use case it writes (`guideline:use-cases` § The Checks); a supplied use case is its supplier's to check (`pattern:request-intake` § A Supplied Use Case): a model-run check that the use case is precise enough for independent readers to derive the same behaviour. The session producing the use case carries it out; the two readers are agents, paired on different models as the kernel's `guardrail:explain-back` pairs its readers. What it costs and misses is still open: `backlog:reproducibility-check-method`. Why: `decision:2026-11-27-a-use-case-is-precise-enough-to-reproduce-its-behaviour`.
 
 ## Shape
 
@@ -23,7 +23,7 @@ The reproducibility check this engine adds to the guardrail battery on a use cas
 3. **Compare the two restatements**, item by item: each flow, each criterion, each stated order.
 4. **Trace every difference to the passage in the use case that allowed it.** Every difference is a defect in the use case.
 5. **Fix that passage.** A difference is never resolved by picking one reader's version.
-6. **Run the check again** on the changed use case, from step 1, until the two restatements agree. The check passes then, and only then.
+6. **Run the check again** on the changed use case, from step 1, until the two restatements agree. The check passes then, and only then. Rounds that never agree are open: `backlog:reproducibility-check-method`.
 
 ## Example
 

@@ -1,13 +1,13 @@
 ---
 backlog_item_uuid: adec17fb-2c7a-46f3-acd7-b4eecf14bc45
-backlog_item_slug: check-the-asking-once-it-is-recorded
+backlog_item_slug: check-the-asking-and-reader-check-once-recorded
 title: "Check the asking and the reader check once their runs are recorded"
 record_schema_version: 1
 scope: repository
 backlog_item_status: open
 categories: [gap]
 discovered_on: 2026-12-09
-discovered_by: "Converting guidelines to patterns, 2026-12-09"
+discovered_by_record: {record_kind: decision, record_uuid: e919effd-797b-41c8-b4a7-2ab87259d1ae, record_title: "Software Product states its procedures, questions and file shapes as patterns, checked where a guardrail can reach them"}
 trigger: "The kernel's request record holds a request's intents and its intake and check attestations"
 concerns: [guardrails]
 related_records:
@@ -28,7 +28,9 @@ A targets field estimated instead of asked, an intent restated without the membe
 
 ## Context to Resume
 
+- Found while making this engine's guidelines into patterns: `decision:2026-12-09-product-states-its-procedures-questions-and-file-shapes-as-patterns`.
 - The kernel plans a request record holding the request, its intents and its intake and check attestations: `backlog:request-record`.
+- Once its runs are recorded, the reader check may be a `procedure` rather than a `repeatable-procedure`, since the kernel's `registry:pattern-types` makes steps with a record of each run a `procedure`.
 
 ## Intended Shape
 

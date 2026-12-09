@@ -7,7 +7,7 @@ scope: repository
 backlog_item_status: open
 categories: [improvement]
 discovered_on: 2026-12-09
-discovered_by: "Converting guidelines to patterns, 2026-12-09"
+discovered_by_record: {record_kind: decision, record_uuid: e919effd-797b-41c8-b4a7-2ab87259d1ae, record_title: "Software Product states its procedures, questions and file shapes as patterns, checked where a guardrail can reach them"}
 trigger: "Another engine checks its results by independent readers and states that check as a pattern"
 concerns: [guardrails]
 related_records:
@@ -27,6 +27,7 @@ Once a second engine states the same procedure, two statements of it drift: a fi
 
 ## Context to Resume
 
+- Found while making this engine's guidelines into patterns: `decision:2026-12-09-product-states-its-procedures-questions-and-file-shapes-as-patterns`.
 - An engine cites only the kernel and the standards it selects (`decision:2026-11-26-engines-cite-only-the-kernel-and-selected-standards`), so a procedure two engines share lives in the kernel (it ties to `guardrail:explain-back`) or in a standard module each selects.
 - `backlog:reproducibility-check-method` keeps what the check costs and misses, which a shared procedure would measure once.
 

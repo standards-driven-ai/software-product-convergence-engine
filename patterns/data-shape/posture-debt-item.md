@@ -24,15 +24,28 @@ A backlog item from `templates/records/backlog.template.md`, with `categories: [
 | --- | --- |
 | § What | The shortcut taken, and what `long-term` would have required instead |
 | § Intended Shape | What the rebuild must produce, precise enough that a session can build it without rediscovering the choice |
-| `trigger` | What reopens it: the experiment showing the idea is worth investing in, the product moving to `long-term`, or an earlier event where the gap could bite sooner |
+| `trigger` | What reopens it, chosen as `guideline:postures` § Recording Posture Debt says |
 | § Why It Matters | What the product cannot do, or risks, until the debt is paid |
 
 ## Example
 
+The UUIDs are placeholders; a real item's are minted by the record tool.
+
 ```markdown
 ---
-(header from the template, with categories: [debt] and
-trigger: "The product moves to long-term, or more than 50 members use it weekly")
+backlog_item_uuid: 00000000-0000-4000-8000-000000000000
+backlog_item_slug: loans-kept-in-one-file
+title: "Loans are kept in one file, not a database"
+record_schema_version: 1
+scope: repository
+backlog_item_status: open
+categories: [debt]
+discovered_on: 2026-12-09
+discovered_by: "Taken under the experimental posture"
+trigger: "The product moves to long-term, or more than 50 members use it weekly"
+concerns: [efficiency]
+related_records:
+  - {record_kind: decision, record_uuid: 00000000-0000-4000-8000-000000000001, record_title: "The library product starts under the experimental posture"}
 ---
 
 # Loans are kept in one file, not a database

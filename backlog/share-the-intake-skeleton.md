@@ -7,7 +7,7 @@ scope: repository
 backlog_item_status: open
 categories: [improvement]
 discovered_on: 2026-12-09
-discovered_by: "Converting guidelines to patterns, 2026-12-09"
+discovered_by_record: {record_kind: decision, record_uuid: e919effd-797b-41c8-b4a7-2ab87259d1ae, record_title: "Software Product states its procedures, questions and file shapes as patterns, checked where a guardrail can reach them"}
 trigger: "A second engine writes its intake as a repeatable-procedure pattern"
 concerns: [session-conduct]
 related_records:
@@ -26,9 +26,10 @@ Once a second engine states its intake, two wordings of one skeleton invite two 
 
 ## Context to Resume
 
-- An engine cites only the kernel and the standards it selects (`decision:2026-11-26-engines-cite-only-the-kernel-and-selected-standards`), so a shared skeleton lives in the kernel.
+- Found while making this engine's guidelines into patterns: `decision:2026-12-09-product-states-its-procedures-questions-and-file-shapes-as-patterns`.
+- An engine cites only the kernel and the standards it selects (`decision:2026-11-26-engines-cite-only-the-kernel-and-selected-standards`), so a shared skeleton lives in the kernel or in a standard module each engine selects.
 - The kernel plans a request record holding a request's intents and intake attestations: `backlog:request-record`.
 
 ## Intended Shape
 
-A kernel `repeatable-procedure` for taking in an input, with named points where an engine adds its own checks; this engine's pattern cites it and keeps only the steps specific to a use case.
+A `repeatable-procedure` for taking in an input, in the kernel or a shared module, with named points where an engine adds its own checks; this engine's pattern cites it and keeps only the steps specific to a use case.

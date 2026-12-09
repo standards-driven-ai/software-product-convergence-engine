@@ -25,20 +25,20 @@ The questions that draw out what a use case is written from: questions 1 to 3 re
 | --- | --- | --- | --- |
 | 1 | Who wants to be able to do this, and what about them bears on it (context, device, what they already know)? | Actor | Several roles named: which one pursues this goal? |
 | 2 | What do they want to be able to do? | Goal | Several goals named: which one is this use case for? |
-| 3 | Why: what does doing it give them? | Goal | None |
+| 3 | Why: what does doing it give them? | Goal | An answer that restates the goal: what do they gain that they lack now? |
 
 ### The Behaviour
 
 | # | Question | Fills | Follow-up |
 | --- | --- | --- | --- |
-| 4 | What is true before they start, and what starts it? | Preconditions, Triggers | None |
+| 4 | What is true before they start, and what starts it? | Preconditions, Triggers | A trigger named as a screen or control: what event or decision of theirs starts it? |
 | 5 | When nothing varies, what happens, step by step? | Main Flow | A step whose order changes the outcome: in which order? |
 | 6 | What can vary on the way that still serves them? | Alternative Flows | For each: where does it branch, and where does it rejoin or end? |
 | 7 | How can it fail: missing or invalid input, an outside system unavailable, a rule that refuses, assistive technology? | Error Flows | For each: what do they see, and what is left unchanged? |
 | 8 | How would they tell it works, and what must not happen? | Acceptance Criteria | An answer that names no observable outcome: what would they see or receive? |
 | 9 | How fast, how available, how accessible must it be? | Quality Criteria | An answer without a measure, threshold or check is asked again for one |
 | 10 | Is anything required of how it is built, and why? | Constraints | A requirement with no reason: what does it protect? |
-| 11 | What is left out for now, what would bring it back, and what happens meanwhile? | Out of Scope | None |
+| 11 | What is left out for now, what would bring it back, and what happens meanwhile? | Out of Scope | An item with nothing that brings it back, or no word on meanwhile: what event would reopen it, and what does the actor do until then? |
 
 The `Fills` column names the parts of the `use-case` definition (§ Parts), at the version `guideline:use-cases` § The Definition It Conforms To pins.
 

@@ -8,7 +8,7 @@ standing: active
 
 # Pattern Registry
 
-This engine's patterns: the shapes a session applies when it writes something another party reads, each under its type (`registry:pattern-types`). The kernel's own are read at the pinned kernel commit. Create one with `task record -- new pattern --slug … --title … --pattern-type …`.
+This engine's patterns: the shapes, question sets and procedures a session applies, each under its type (`registry:pattern-types`). The kernel's own are read at the pinned kernel commit. Create one with `task record -- new pattern --slug … --title … --pattern-type …`.
 
 | Pattern | Title |
 | --- | --- |

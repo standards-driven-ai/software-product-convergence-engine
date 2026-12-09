@@ -7,7 +7,7 @@ scope: repository
 backlog_item_status: open
 categories: [gap]
 discovered_on: 2026-12-09
-discovered_by: "Converting guidelines to patterns, 2026-12-09"
+discovered_by_record: {record_kind: decision, record_uuid: e919effd-797b-41c8-b4a7-2ab87259d1ae, record_title: "Software Product states its procedures, questions and file shapes as patterns, checked where a guardrail can reach them"}
 trigger: "The kernel lets a workspace select an engine's guardrails, or this engine's product-record patterns move to a standard module a workspace selects"
 concerns: [guardrails]
 related_records:
@@ -21,7 +21,7 @@ related_records:
 
 ## What
 
-`guardrail:product-pattern-conformance` asks the Conformance Question of `pattern:product-posture-file`, `pattern:product-targets-file`, `pattern:posture-debt-item` and `pattern:request-intake` of each instance in a change, but those instances (a product's `posture.yaml` and `targets.yaml`, its debt items, its use cases) live in a workspace, never in this repository. A repository's battery runs the kernel's guardrails, its selected standard modules' and its own (`guideline:engine-guardrails` § The Home; `guideline:review-battery` § Selecting Guardrails), so this engine's guardrail runs today only on posture entries in its own `registry:postures`.
+`guardrail:product-pattern-conformance` asks the Conformance Question of `pattern:product-posture-file`, `pattern:product-targets-file`, `pattern:posture-debt-item` and `pattern:request-intake` of each instance in a change, but those instances (a product's `posture.yaml` and `targets.yaml`, its debt items, its use cases) live in a workspace, never in this repository. A repository's battery runs the kernel's guardrails, its selected standard modules' and its own (`guideline:engine-guardrails` § The Home; `guideline:review-battery` § Selecting Guardrails and § Standard Module Closed-Question Guardrails), so this engine's guardrail runs today only on posture entries in its own `registry:postures`.
 
 ## Why It Matters
 
@@ -29,6 +29,7 @@ A posture file naming a posture not in force, a targets file missing its `idle` 
 
 ## Context to Resume
 
+- Found while making this engine's guidelines into patterns: `decision:2026-12-09-product-states-its-procedures-questions-and-file-shapes-as-patterns`.
 - `backlog:lint-enforces-the-posture-shortcut-rule` is the neighbouring gap for whether a shortcut has a debt item at all, and may close by the same means.
 - Options: the kernel lets a workspace select the guardrails of an engine it works with; or these patterns and the guardrail move to a standard module that a workspace holding products selects.
 

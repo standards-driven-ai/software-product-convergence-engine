@@ -22,10 +22,10 @@ Every question is closed: it names the form of a valid answer, and an answer not
 
 | # | Question | Fills | A valid answer |
 | --- | --- | --- | --- |
-| 1 | What load is the product planned for now, and at its growth target? Is any other load worth naming? | `loads` | Each load with its numbers: members, requests, records, data held |
+| 1 | What load is the product planned for now, and at its growth target? Is any other load worth naming? | `loads` | Each load in the field's form, `now` and `growth-target` among them |
 | 2 | Is the product mostly idle, spiky or steady? | `traffic_pattern` | One of the field's values |
-| 3 | At which load must what be measured, and what number must it meet? | `targets` | Each target as a load, a measure and a number; or "none" |
-| 4 | What would show the idea is worth investing in, by what number, read by what date? | `success_measure`, where the file's shape requires it | A measure, a number and a date |
+| 3 | At which load must what be measured, and what number must it meet? | `targets` | Each target in the field's form; or "none", for an empty list |
+| 4 | What would show the idea is worth investing in, by what number, read by what date? | `success_measure`, where the file's shape requires it | The field's form |
 | 5 | What is the most the product may cost to run in a month, in which currency, at each load, and with no use at all? | `run_cost_ceiling` | A currency and an amount for each load the field requires |
 | 6 | In how many weeks must the first version be in use? | `time_to_first_version_weeks` | A whole number of weeks |
 

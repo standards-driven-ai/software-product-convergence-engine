@@ -42,4 +42,4 @@ A posture has the shape the kernel's `guideline:postures` gives every engine's p
 3. **When the product moves to `long-term`**, every open posture debt item is reopened, and what was built under the earlier posture is rebuilt to the items' targets; the maintenance burden is carried only until then. An item is retired by deleting it in the change that pays it.
 4. **When an experiment shows the idea is not worth investing in**, the product is set down, and its open debt items are retired with it.
 
-`guardrail:product-pattern-conformance` checks posture entries in this engine's own `registry:postures`. It cannot reach a product's posture file or its debt items, which live in a workspace, and the pinned kernel's `engine-lint` does not read them: `backlog:check-product-records-where-they-live`, `backlog:lint-enforces-the-posture-shortcut-rule`.
+`guardrail:product-pattern-conformance` checks posture entries in this engine's own `registry:postures`. It cannot reach a product's posture file or its debt items, which live in a workspace: `backlog:check-product-records-where-they-live`, `backlog:lint-enforces-the-posture-shortcut-rule`.

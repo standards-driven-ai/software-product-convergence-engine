@@ -29,4 +29,4 @@ How a product states the numbers every engine working on it needs before choosin
 
 Every engine working on the product reads the file where its standards depend on any of these numbers, and chooses within them. No engine writes to it.
 
-`guardrail:product-pattern-conformance` cannot reach a product's targets file, which lives in a workspace, and the pinned kernel's `engine-lint` does not read it: `backlog:check-product-records-where-they-live`.
+`guardrail:product-pattern-conformance` cannot reach a product's targets file, which lives in a workspace: `backlog:check-product-records-where-they-live`.

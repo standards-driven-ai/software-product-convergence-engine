@@ -24,12 +24,12 @@ This engine's guidelines held steps a session carries out (taking in a request, 
 
 ## Decision
 
-The maintainer directed, for this engine:
+For this engine:
 
-- **Patterns first, guidelines kept thin.** Every section of a guideline that is a procedure, a question set or a shape moves to a pattern of that type, and the guideline keeps only how to choose and why, citing the pattern. In this engine that is `pattern:request-intake`, `pattern:use-case-intent-questions`, `pattern:product-posture-file`, `pattern:posture-debt-item`, `pattern:product-targets-questions` and `pattern:independent-reader-reproducibility`; `guideline:scope-and-results` stays a guideline.
-- **A question set states its questions in full.** `pattern:use-case-intent-questions` draws out one question for each part of the `use-case` definition that a member's answer fills (`guideline:use-cases` § The Definition It Conforms To), with the follow-up for an answer that does not fill it.
-- **A guardrail covers the patterns wherever a check can read an instance.** `guardrail:product-pattern-conformance` asks each changed instance its pattern's Conformance Question, and the kernel's `guardrail:standard-form` runs over this engine's guidelines and patterns.
-- **Every gap is tracked.** A pattern no guardrail can yet check, and a move this engine cannot make alone, is a backlog item stating its target, its trigger and the gap meanwhile.
+- **The procedures, question sets and file shapes in its guidelines become patterns, and the guidelines keep only how to choose and why, citing them.** The new patterns are `pattern:request-intake`, `pattern:use-case-intent-questions`, `pattern:product-posture-file`, `pattern:posture-debt-item`, `pattern:product-targets-questions` and `pattern:independent-reader-reproducibility`. `guideline:scope-and-results` stays a guideline. The table in `guideline:use-cases` § The Definition It Conforms To stays too: it maps what a use case holds to the definition's section and checks that own it, an index of cross-references rather than a shape or per-value data.
+- **The questions that draw out a use case's intent are stated in full**, in `pattern:use-case-intent-questions`: each names the part of the `use-case` definition its answer fills and, where an answer can fall short, the follow-up that asks again.
+- **`guardrail:product-pattern-conformance` asks each instance the change adds or alters, and each instance of a pattern the change alters, its pattern's Conformance Question,** and the kernel's `guardrail:standard-form` runs over this engine's guidelines and patterns.
+- **The gaps this leaves are backlog items** stating their target, their trigger and the gap meanwhile.
 
 ## Rationale
 
@@ -45,7 +45,9 @@ No alternative was weighed: this Decision records a directive.
 
 - `guideline:intake`, `guideline:postures`, `guideline:product-targets` and `guideline:use-cases` cite the new patterns and keep only guidance.
 - `.engine-review.yaml` puts `patterns/**` on the records surface and selects `guardrail:standard-form` and `guardrail:product-pattern-conformance`; `.engine-lint.yaml` governs `guardrails/`.
-- The gaps are `backlog:check-product-records-where-they-live`, `backlog:check-the-asking-once-it-is-recorded`, `backlog:share-the-independent-reader-check`, `backlog:share-the-intake-skeleton` and `backlog:share-the-targets-questions-with-design`.
+- The gaps are `backlog:check-product-records-where-they-live`, `backlog:check-the-asking-and-reader-check-once-recorded`, `backlog:check-pattern-conformance-in-the-kernel`, `backlog:share-the-independent-reader-check`, `backlog:share-the-intake-skeleton` and `backlog:share-the-targets-questions`.
+- A change to a pattern reruns `guardrail:product-pattern-conformance` over that pattern's instances already in the repository, a cost that grows with their number.
+- A reader check whose readers disagree is run again from its first step (`pattern:independent-reader-reproducibility` step 6), each round costing two more readers; how many rounds is open in `backlog:reproducibility-check-method`.
 
 ## Authors and Contributors
 

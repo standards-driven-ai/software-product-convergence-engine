@@ -21,9 +21,9 @@ The steps a session of this engine carries out on every request that leads to a 
 ### A Request for a Use Case
 
 1. **Record the request as received.** A routed request keeps a reference to the request it came from; a direct request is recorded as the member stated it.
-2. **Restate it as intent**, in the member's terms: who wants to be able to do what, and why, drawn out with `pattern:use-case-intent-questions`. Clarifying is done in place; it is not a result.
+2. **Restate it as intent**, in the member's terms: who wants to be able to do what, and why, drawn out with `pattern:use-case-intent-questions`, each question first answered from the records as step 3 says. Clarifying is done in place; it is not a result.
 3. **Answer each question from the product's records**, and ask the member only what none answers, each question with a proposal where the records support one (`guideline:intake` § Answering From the Records).
-4. **Turn every point the member has not settled into a question**, never an assumption (`guideline:intake` § No Requirement Is Invented). A question that blocks confirmation goes in the use case's Open Questions; one that changes nothing in it goes to the backlog (the `use-case` definition § Open Questions, at the version `guideline:use-cases` § The Definition It Conforms To pins).
+4. **Turn every point the member has not settled into a question**, never an assumption, placed where the `use-case` definition's § Open Questions says, at the version `guideline:use-cases` § The Definition It Conforms To pins (why: `guideline:intake` § No Requirement Is Invented).
 5. **Write the use case** to that definition, and check it per `guideline:use-cases` § The Checks.
 6. **Put it to the member for confirmation** once the battery passes. It is in force only once confirmed; the default confirming role is `product-manager` (`backlog:use-case-confirming-role`).
 
@@ -46,4 +46,4 @@ A member asks directly for borrowers to renew loans online.
 
 ## Conformance Question
 
-> A use case written from a request: does it cite the recorded request among its Sources? A supplied use case: does it record its origin by `supplied_by_member_uuid`?
+> Does the use case record its source: the recorded request among its Sources if it was written from a request, or its origin by `supplied_by_member_uuid` if a person supplied it?
