@@ -2,11 +2,11 @@
 pattern_uuid: 42681833-05a0-4507-99ea-d7a99125e044
 pattern_slug: product-targets-file
 title: "A Product's Targets File"
-record_schema_version: 1
+record_schema_version: 2
 scope: repository
 standing: active
 pattern_type: data-shape
-related_records:
+governed_by:
   - {record_kind: decision, record_uuid: 9159523c-612e-45af-bf24-a5b80f2ba06e, record_title: "A product states its own targets, run-cost ceiling, load and time to first version beside its posture"}
 ---
 

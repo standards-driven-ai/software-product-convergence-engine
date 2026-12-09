@@ -2,9 +2,9 @@
 guideline_uuid: 0df26340-3e9a-44e2-8299-3d52d266db80
 guideline_slug: scope-and-results
 title: "What Product Produces and Its Bounds"
-record_schema_version: 1
+record_schema_version: 2
 standing: active
-related_records:
+governed_by:
   - {record_kind: decision, record_uuid: 842e488d-a297-4f2c-993a-a3e52b95338e, record_title: "Software Product produces use cases and states its own bounds"}
   - {record_kind: decision, record_uuid: 9159523c-612e-45af-bf24-a5b80f2ba06e, record_title: "A product states its own targets, run-cost ceiling, load and time to first version beside its posture"}
 ---

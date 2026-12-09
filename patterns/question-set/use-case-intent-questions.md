@@ -2,11 +2,11 @@
 pattern_uuid: 326f72eb-07e8-415f-ac1a-0955b262676a
 pattern_slug: use-case-intent-questions
 title: "Questions That Draw Out a Use Case's Intent"
-record_schema_version: 1
+record_schema_version: 2
 scope: repository
 standing: active
 pattern_type: question-set
-related_records:
+governed_by:
   - {record_kind: decision, record_uuid: 2aac574d-ee86-4897-85de-34d5f24deb09, record_title: "Software Product takes in a member's intent, through a steward or directly"}
   - {record_kind: decision, record_uuid: 03346ff4-10f3-4a9b-b03b-c08e5ad6aba9, record_title: "A use case is precise enough that independent readers derive the same behaviour"}
 ---

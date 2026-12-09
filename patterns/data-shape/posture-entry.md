@@ -2,11 +2,11 @@
 pattern_uuid: 20cfe83e-8d03-4560-b674-6ade239466f4
 pattern_slug: posture-entry
 title: "A Posture Entry"
-record_schema_version: 1
+record_schema_version: 2
 scope: repository
 standing: active
 pattern_type: data-shape
-related_records:
+governed_by:
   - {record_kind: decision, record_uuid: ace8b602-fae0-46c6-ba27-c956d969cc12, record_title: "Each product selects a posture; two ship, and a workspace may override them or add its own"}
 ---
 

@@ -2,11 +2,11 @@
 pattern_uuid: 7c2d9cf5-300b-4d2a-8008-d82339a59fe5
 pattern_slug: request-intake
 title: "Taking In a Request"
-record_schema_version: 1
+record_schema_version: 2
 scope: repository
 standing: active
 pattern_type: repeatable-procedure
-related_records:
+governed_by:
   - {record_kind: decision, record_uuid: 2aac574d-ee86-4897-85de-34d5f24deb09, record_title: "Software Product takes in a member's intent, through a steward or directly"}
 ---
 

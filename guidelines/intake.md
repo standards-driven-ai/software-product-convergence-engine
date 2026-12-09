@@ -2,9 +2,9 @@
 guideline_uuid: 440254f9-0e84-4c07-8717-fe81f6223424
 guideline_slug: intake
 title: "Taking In a Member's Intent"
-record_schema_version: 1
+record_schema_version: 2
 standing: active
-related_records:
+governed_by:
   - {record_kind: decision, record_uuid: 2aac574d-ee86-4897-85de-34d5f24deb09, record_title: "Software Product takes in a member's intent, through a steward or directly"}
 ---
 

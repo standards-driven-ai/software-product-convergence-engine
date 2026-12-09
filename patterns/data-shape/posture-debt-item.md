@@ -2,11 +2,11 @@
 pattern_uuid: f558909b-55c8-4aba-956f-1db98b1595bc
 pattern_slug: posture-debt-item
 title: "A Posture Debt Item"
-record_schema_version: 1
+record_schema_version: 2
 scope: repository
 standing: active
 pattern_type: data-shape
-related_records:
+governed_by:
   - {record_kind: decision, record_uuid: ace8b602-fae0-46c6-ba27-c956d969cc12, record_title: "Each product selects a posture; two ship, and a workspace may override them or add its own"}
 ---
 
