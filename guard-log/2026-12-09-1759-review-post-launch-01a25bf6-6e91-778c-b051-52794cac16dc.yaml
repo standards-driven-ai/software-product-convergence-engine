@@ -1,0 +1,30 @@
+# A review-battery run (guideline:review-battery § Run Log). Written by `engine-review new-run-log`; add each catch
+# (a finding that led to a change) before committing, then never edit it.
+run_log_uuid: 01a25bf6-6e91-778c-b051-52794cac16dc
+ran_at: 2026-12-09T17:59:00Z
+branch: review/post-launch
+mode: agentic
+# Range reviewed: product #4: kernel pin and engine-migrate (4c4b3cb..3f9c360).
+reviewed_head: 3f9c3605f767a86bd6e2f260b07c4af2bca814b3
+lint:
+  findings: {}
+guardrails:
+  ran:
+  - decision-retrospective
+  - explain-back
+  - external-claims
+  - intake-completeness
+  - privacy-and-forbidden-names
+  - product-pattern-conformance
+  - ratification-backing
+  - reference-integrity
+  - reference-semantics
+  - ruling-conformance
+  - standard-form
+  - standards-conformance
+  - token-efficiency
+  - versioning-semantics
+  not_applicable:
+  - hidden-choice
+catches:
+  - {by: standards-conformance, class: violation, note: "migrated templates kept schema-1 guidance; recopied from the pinned kernel"}
