@@ -36,12 +36,12 @@ Every use case conforms to the `use-case` definition, version 0.1.0, cited by pa
 ## What This Engine Adds
 
 1. **Order stated, not implied.** Wherever the order of steps changes the outcome, the flows and the acceptance criteria state the order.
-2. **Nothing filled by assumption.** A statement with no source in the member's request, a supplied result or a ruling becomes an open question, per `guideline:intake` § One Intake, Whichever Way the Request Arrives, step 4.
+2. **Nothing filled by assumption.** A statement with no source in the member's request, a supplied result or a ruling becomes an open question, per `guideline:intake` § No Requirement Is Invented.
 
 ## The Checks
 
 The full guardrail battery runs on every result this engine produces, each applicable guardrail in it, the definition's checks included (definition § Checks). It runs once this engine completes its portion of a request and before this engine's branch merges to the request branch (the request branch is what merges to main). A result is fully settled and checked before it passes to another engine or is committed. The one check this engine adds:
 
-- **Reproducibility**, a model-run check: two independent readers, each given only the use case, restate its flows, criteria and order. Every difference between the two restatements is a defect in the use case, traced to the passage that allowed it and fixed there, never resolved by picking one reader's version. The readers follow the kernel's explain-back guardrail: `backlog/reproducibility-check-method.md`.
+- **Reproducibility**, a model-run check that two independent readers given only the use case derive the same flows, criteria and order, carried out by `pattern:independent-reader-reproducibility`. Its cost and what it misses are still to be measured: `backlog/reproducibility-check-method.md`.
 
 A use case is put to the member for confirmation only after the battery passes.

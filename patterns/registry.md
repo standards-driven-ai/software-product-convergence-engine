@@ -14,3 +14,8 @@ This engine's patterns: the shapes a session applies when it writes something an
 | --- | --- |
 | `pattern:posture-entry` | A Posture Entry |
 | `pattern:product-targets-file` | A Product's Targets File |
+| `pattern:use-case-intent-questions` | Questions That Draw Out a Use Case's Intent |
+| `pattern:product-posture-file` | A Product's Posture File |
+| `pattern:product-targets-questions` | Questions That Draw Out a Product's Targets |
+| `pattern:independent-reader-reproducibility` | Checking a Use Case by Two Independent Readers |
+| `pattern:request-intake` | Taking In a Request |
