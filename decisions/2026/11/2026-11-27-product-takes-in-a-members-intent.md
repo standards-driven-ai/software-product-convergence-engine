@@ -17,7 +17,7 @@ A use case is only as good as the request it was written from. Requests reach th
 
 ## Decision
 
-One intake, whichever way a request arrives: it is recorded as received, restated as intent in the member's terms, answered from the product's records before the member is asked, never filled by assumption, then written, checked and put to the member for confirmation. A use case a person supplies is taken in as a supplied result, as checked by its supplier and never silently rewritten. Until the scope domain has standards, admission is the member's own statement. The steps and their conditions: `guideline:intake`.
+One intake, whichever way a request arrives: it is recorded as received, restated as intent in the member's terms, answered from the product's records before the member is asked, never filled by assumption, then written, checked and put to the member for confirmation. A use case a person supplies is taken in as a supplied result, as checked by its supplier and never silently rewritten. Until the scope domain has standards, admission is the member's own statement. The steps: `pattern:request-intake`; their conditions: `guideline:intake`.
 
 ## Rationale
 

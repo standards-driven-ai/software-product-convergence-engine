@@ -10,23 +10,20 @@ related_records:
 
 # Taking In a Member's Intent
 
-How a request becomes a use case's intent, whether a steward routes it here, a member brings it directly, or a person supplies a use case. Read it before acting on any request. Why: `decision:2026-11-27-product-takes-in-a-members-intent`.
+How a request becomes a use case's intent: which questions reach the member, what they propose, and why nothing is filled by assumption. Read it before acting on any request. Every request is taken in by the same steps, `pattern:request-intake` (a steward adds coordination, never a different standard); the questions that draw out the intent are `pattern:use-case-intent-questions`. Why: `decision:2026-11-27-product-takes-in-a-members-intent`; the split into patterns, `decision:2026-12-09-product-states-its-procedures-questions-and-file-shapes-as-patterns`.
 
-## One Intake, Whichever Way the Request Arrives
+## Answering From the Records
 
-1. **The request is recorded as received.** A routed ask keeps a reference to the request it came from; a direct request is recorded as the member stated it.
-2. **The request is restated as intent:** who wants to be able to do what, and why, in the member's terms. Clarifying is done in place; it is not a result.
-3. **Self-check, then ask.** Every question is first answered from the product's own records (its use cases in force and, once they exist, its product definition and feature register). The member is asked only what no record answers, and each question offers a proposal where one can be reasoned from the records.
-4. **No requirement is invented.** A gap the member has not settled becomes a question; it is never filled with an assumption. Which questions a use case carries, and where one that changes nothing in it goes, is the `use-case` definition's (`standard-modules/result-kind/use-case/definition.md` § Open Questions in `convergence-engine-standards`). The product's posture (`registry:postures`, `guideline:postures`) guides the proposals offered with a question.
-5. **The use case is written and checked** per `guideline:use-cases`, then put to the member for confirmation. It is in force only once confirmed; the default confirming role is `product-manager` (`backlog/use-case-confirming-role.md`).
+1. **Every question is first answered from the product's own records:** its use cases in force and, once they exist, its product definition and feature register. The member is asked only what no record answers.
+2. **A question offers a proposal wherever one can be reasoned from the records**, for the member to accept or correct. The product's posture (`registry:postures`, `guideline:postures`) guides the proposals offered.
+
+## No Requirement Is Invented
+
+A gap the member has not settled becomes a question; it is never filled with an assumption. Which questions a use case carries, and where one that changes nothing in it goes, is the `use-case` definition's § Open Questions, at the version `guideline:use-cases` § The Definition It Conforms To pins.
 
 ## A Supplied Use Case
 
-A use case a person supplies is taken in as a supplied result:
-
-- its origin records that a person supplied it and which member, by reference, never by name or contact detail (the `use-case` definition's `supplied_by_member_uuid`);
-- it is taken as having passed the `use-case` definition's checks, which its supplier runs, and this engine does not run them again (the module's Decision "The definition owns every check that runs on the file; the producer keeps what only it can judge", in `convergence-engine-standards`);
-- the engine does not silently rewrite a supplied use case.
+A use case a person supplies is taken in as a supplied result, by `pattern:request-intake` § A Supplied Use Case. It is taken as having passed the `use-case` definition's checks, which its supplier runs (the module's Decision "The definition owns every check that runs on the file; the producer keeps what only it can judge", in `convergence-engine-standards`).
 
 ## Admission, Until the Scope Domain Has Standards
 

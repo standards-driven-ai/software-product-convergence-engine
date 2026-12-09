@@ -30,6 +30,7 @@ Too costly and the engine is slower than writing by hand; misses that are never 
 - Measurement that costs tokens or time is an advanced opt-in; this engine has opted in (2026-11-26).
 - No cost of a Product run has been measured.
 - Running the battery in chunks, one use case at a time, is a post-launch optimization, not part of this item.
+- Open: what happens when rounds of `pattern:independent-reader-reproducibility` never reach agreement, for example a difference that comes from a reader's model rather than the text; one option is to put the difference to the member.
 
 ## Intended Shape
 

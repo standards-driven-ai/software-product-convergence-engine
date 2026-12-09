@@ -1,0 +1,46 @@
+# A review-battery run (guideline:review-battery § Run Log). Written by `engine-review new-run-log`; add each catch
+# (a finding that led to a change) before committing, then never edit it.
+run_log_uuid: 01a25a97-14f9-7707-9b28-da5335d6c5b6
+ran_at: 2026-12-09T11:36:00Z
+branch: records/guidelines-to-patterns
+mode: agentic
+lint:
+  findings:
+    DECISION_PRINCIPLES: 1
+guardrails:
+  ran:
+  - decision-retrospective
+  - explain-back
+  - external-claims
+  - intake-completeness
+  - privacy-and-forbidden-names
+  - product-pattern-conformance
+  - ratification-backing
+  - reference-integrity
+  - reference-semantics
+  - ruling-conformance
+  - standard-form
+  - standards-conformance
+  - token-efficiency
+  - versioning-semantics
+  not_applicable:
+  - hidden-choice
+catches:
+  - {by: standard-form, class: violation, note: "debt-item shape left in guideline:postures; moved to pattern:posture-debt-item"}
+  - {by: standard-form, class: escalation, note: "use-cases definition table; kept as a cross-reference index, stated in the directive Decision"}
+  - {by: ruling-conformance, class: violation, note: "new guardrail and patterns had no Decision; directive Decision created, bullets restated as this change's acts"}
+  - {by: ruling-conformance, class: violation, note: "Conformance Question held two questions; merged into one closed question"}
+  - {by: ruling-conformance, class: violation, note: "question set lacked follow-ups for Q3, Q4 and Q11; added"}
+  - {by: standards-conformance, class: violation, note: "guardrail question narrower than its changed-pattern bullet; widened"}
+  - {by: standards-conformance, class: violation, note: "debt-item example header was a placeholder; written in full"}
+  - {by: standards-conformance, class: violation, note: "new backlog items did not cite their origin; discovered_by_record set; two slugs renamed to match their scope"}
+  - {by: standards-conformance, class: escalation, note: "whether the pattern-conformance guardrail belongs in the kernel; tracked as a backlog item, put to the ratifier"}
+  - {by: reference-integrity, class: violation, note: "debt-item trigger restated the guideline; defers to it"}
+  - {by: reference-integrity, class: advisory, note: "restated definition rules in request-intake and targets answers; defer to the owner"}
+  - {by: external-claims, class: violation, note: "claims about engine-lint, design and kernel templates uncited; removed or cited at the pinned commit"}
+  - {by: decision-retrospective, class: violation, note: "kernel move and the hybrid form unrecorded; backlog:check-pattern-conformance-in-the-kernel"}
+  - {by: intake-completeness, class: violation, note: "kernel move not tracked; same backlog item"}
+  - {by: reference-semantics, class: violation, note: "intake skeleton home and a review-battery citation inaccurate; corrected"}
+  - {by: token-efficiency, class: advisory, note: "intake intro and supplied-use-case section repeated themselves; trimmed"}
+  - {by: ratification-backing, class: pending-approval, note: "statement coverage and sign-statement for the Decisions and config; put to the maintainer"}
+  - {by: explain-back, class: advisory, note: "version bump not explained in the diff; stated in the description"}

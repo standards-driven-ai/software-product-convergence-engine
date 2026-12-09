@@ -6,6 +6,7 @@ governed_dirs:
   - backlog
   - changes
   - decisions
+  - guardrails
   - guidelines
   - patterns
   - principles

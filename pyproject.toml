@@ -1,6 +1,6 @@
 [project]
 name = "software-product-convergence-engine"
-version = "0.2.0"
+version = "0.3.0"
 description = "Makes a software product's decisions (what it is, which features are admitted, what it must do and what it costs) and does or assists the research behind them, for several products, each in its own directory."
 # The kernel's floor, Python 3.14; `.python-version` selects it so a newer global pin does not override the project.
 requires-python = ">=3.14"

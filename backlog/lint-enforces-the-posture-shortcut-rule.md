@@ -27,7 +27,7 @@ A shortcut taken with no debt item is invisible when the product moves to `long-
 
 ## Context to Resume
 
-- `guideline:postures` (closing paragraph) records the gap: the pinned kernel's `engine-lint` reads neither a registry's sections nor a product's records, and none of this engine's guardrails reviews them.
+- `guideline:postures` (closing paragraph) records the gap: `guardrail:product-pattern-conformance`, which asks a debt item `pattern:posture-debt-item`'s Conformance Question, cannot reach a workspace (`backlog:check-product-records-where-they-live`), and it does not check that a shortcut has an item at all.
 - The shape of a posture is the kernel's `guideline:postures`; this engine's entries follow `pattern:posture-entry`.
 
 ## Intended Shape

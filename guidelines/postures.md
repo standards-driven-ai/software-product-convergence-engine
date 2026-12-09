@@ -26,7 +26,7 @@ A posture has the shape the kernel's `guideline:postures` gives every engine's p
 
 ## Selecting a Posture
 
-1. **A product's posture is the `posture` field** of `products/{product_slug}/posture.yaml`, in the workspace that holds the product's records: one value among the postures in force for it (§ Overriding and Adding Postures, rule 5).
+1. **A product's posture is the `posture` field** of its posture file, `pattern:product-posture-file`: one value among the postures in force for it (§ Overriding and Adding Postures, rule 5).
 2. **The member who confirms the product's use cases selects it**, and may change it at any time; the commit that changes it states the reason.
 3. **With no posture selected, nothing assumes one:** a choice that depends on the posture is put to the member as a question.
 
@@ -38,12 +38,8 @@ A posture has the shape the kernel's `guideline:postures` gives every engine's p
 ## Recording Posture Debt
 
 1. **Every shortcut or accepted trade-off a posture allows and the shipped `long-term` posture does not is recorded as a backlog item of kind `debt`** in the workspace that holds the product's records, in the same change that takes it. Under the shipped postures, that is every shortcut taken under `experimental`. A shortcut with no item is not allowed, whichever engine takes it.
-2. **The item states four things:**
-   - **What was cut** (§ What): the shortcut, and what `long-term` would have required instead.
-   - **The defined target** (§ Intended Shape): what the rebuild must produce, precise enough that a session can build it without rediscovering the choice.
-   - **The trigger that reopens it** (the `trigger` field): for example, the experiment showing the idea is worth investing in, or the product moving to `long-term`; an earlier trigger where the gap could bite sooner.
-   - **The known gap meanwhile** (§ Why It Matters): what the product cannot do, or risks, until the debt is paid.
+2. **The item has the shape `pattern:posture-debt-item` gives.** Choose a trigger earlier than the move to `long-term` wherever the gap could bite sooner.
 3. **When the product moves to `long-term`**, every open posture debt item is reopened, and what was built under the earlier posture is rebuilt to the items' targets; the maintenance burden is carried only until then. An item is retired by deleting it in the change that pays it.
 4. **When an experiment shows the idea is not worth investing in**, the product is set down, and its open debt items are retired with it.
 
-No lint check enforces the shape or the debt yet: the pinned kernel's `engine-lint` reads neither a registry's sections nor a product's records, and none of this engine's own guardrails (`guardrails/`) reviews them yet.
+`guardrail:product-pattern-conformance` checks posture entries in this engine's own `registry:postures`. It cannot reach a product's posture file or its debt items, which live in a workspace: `backlog:check-product-records-where-they-live`, `backlog:lint-enforces-the-posture-shortcut-rule`.
