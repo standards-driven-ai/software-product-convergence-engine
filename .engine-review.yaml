@@ -8,7 +8,7 @@ base: main
 generated_files: [uv.lock, .agent-definitions/agents/guard-*.md, .agent-definitions/skills/review-battery.md]
 
 surfaces:
-  records: [backlog/**, decisions/**, "guardrails/*.md", registries/**, engine.yaml]
+  records: [backlog/**, decisions/**, "guardrails/*.md", patterns/**, registries/**, engine.yaml]
   templates: [templates/**]
   tooling:
     - .githooks/**
@@ -39,6 +39,9 @@ guardrails:
   intake-completeness: [all]
   hidden-choice: [all]
   external-claims: [all]
+  standard-form: [records, guidance]
+  # This engine's own (guardrails/*.md).
+  product-pattern-conformance: [records]
 
 # person: a member signs each Change before it merges, so guardrail:hidden-choice is held; none: nobody must, and it gates.
 # A .engine-review.yaml in a subdirectory may set it for that subtree; each file takes its own setting, and a Change needs a signature only for the files whose setting requires one.
