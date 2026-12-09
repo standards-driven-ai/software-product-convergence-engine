@@ -1,0 +1,9 @@
+# This engine's identity (kernel: artifact-types/registry.md § Engine Identity).
+# engine_uuid was minted by engine-scaffold and never changes; a fork mints a new one.
+engine_uuid: 3aea950e-e283-4438-b8a5-a799ecc53d6a
+engine_slug: software-product
+engine_name: "Software Product"
+engine_purpose: "Makes a software product's decisions (what it is, which features are admitted, what it must do and what it costs) and does or assists the research behind them, for several products, each in its own directory."
+engine_version: "0.1.0"
+# Empty until the first standards package is signed, so a steward routes nothing here yet.
+produced_result_kinds: []
