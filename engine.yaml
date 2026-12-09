@@ -4,6 +4,25 @@ engine_uuid: 3aea950e-e283-4438-b8a5-a799ecc53d6a
 engine_slug: software-product
 engine_name: "Software Product"
 engine_purpose: "Makes a software product's decisions (what it is, which features are admitted, what it must do and what it costs) and does or assists the research behind them, for several products, each in its own directory."
-engine_version: "0.2.0"
+engine_version: "0.3.0"
 # The result kind this engine produces: decision:2026-11-27-what-product-produces-and-its-bounds.
 produced_result_kinds: [use-case]
+# What this engine will not do, one bound per item of its owner, guideline:scope-and-results § What Is Outside.
+# A slug never changes: a misroute names the bound it crossed by it.
+bounds:
+  - {bound_slug: group-goals, statement: "Does not set the group's goals."}
+  - {bound_slug: group-efforts, statement: "Does not set the group's efforts."}
+  - {bound_slug: order-across-products, statement: "Does not order work across products."}
+  - {bound_slug: funding-decisions, statement: "Does not decide what to fund."}
+  - {bound_slug: technical-design, statement: "Does not do technical design."}
+  - {bound_slug: user-experience-design, statement: "Does not do user-experience design."}
+  - {bound_slug: feasibility, statement: "Does not judge feasibility."}
+  - {bound_slug: design-and-implementation-work, statement: "Does not do work under design or implementation standards."}
+  - {bound_slug: rollout, statement: "Does not roll out a product or feature."}
+  - {bound_slug: feature-flags, statement: "Does not manage feature flags."}
+  - {bound_slug: running-experiments, statement: "Does not run experiments."}
+  - {bound_slug: acting-on-price, statement: "Does not act on price."}
+  - {bound_slug: outside-communications, statement: "Does not write announcements or other words for readers outside the group."}
+  - {bound_slug: outside-contact, statement: "Does not contact people outside the group."}
+  - {bound_slug: answering-customers, statement: "Does not answer customers."}
+  - {bound_slug: audits, statement: "Does not carry out audits."}

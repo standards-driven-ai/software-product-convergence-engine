@@ -42,4 +42,4 @@ Named by the work, never by who does it:
 - announcements and other words for readers outside the group;
 - contacting people outside the group, answering customers, and audits.
 
-`engine.yaml`'s `produced_result_kinds` declares it. Its `bounds` join it once the kernel's manifest allows the field (`decision:2026-11-26-engines-cite-only-the-kernel-and-selected-standards` § Consequences in the kernel; `backlog:declare-bounds-in-the-engine-manifest`).
+`engine.yaml`'s `produced_result_kinds` declares it, and its `bounds` declare what is outside, one bound for each item above.
