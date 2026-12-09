@@ -1,0 +1,40 @@
+# A review-battery run (guideline:review-battery § Run Log). Written by `engine-review new-run-log`; add each catch
+# (a finding that led to a change) before committing, then never edit it.
+run_log_uuid: 01a25a70-d05b-71dd-8775-52f2e29fc50b
+ran_at: 2026-12-09T10:54:00Z
+branch: manifest/produced-result-kinds
+mode: agentic
+lint:
+  findings:
+    DECISION_PRINCIPLES: 1
+guardrails:
+  ran:
+  - decision-retrospective
+  - explain-back
+  - external-claims
+  - intake-completeness
+  - privacy-and-forbidden-names
+  - ratification-backing
+  - reference-integrity
+  - reference-semantics
+  - ruling-conformance
+  - standards-conformance
+  - token-efficiency
+  - versioning-semantics
+  not_applicable:
+  - hidden-choice
+catches:
+  - {by: intake-completeness, class: violation, note: "description did not restate the asks with their states"}
+  - {by: intake-completeness, class: violation, note: "bounds deferred with no backlog item"}
+  - {by: versioning-semantics, class: violation, note: "engine_version not bumped for an added routing capability"}
+  - {by: external-claims, class: escalation, note: "uncited claim about the kernel manifest"}
+  - {by: reference-integrity, class: advisory, note: "guideline restated the manifest value"}
+  - {by: standards-conformance, class: advisory, note: "comment verb differed from the field's"}
+  - {by: decision-retrospective, class: advisory, note: "no rule or check moves draft standards to active after ratification"}
+  - {by: versioning-semantics, class: advisory, note: "uv.lock root version not relocked"}
+  - {by: intake-completeness, class: advisory, note: "citation for bounds pointed at the wrong section"}
+cost:
+  agent_runs: 15
+  approximate_tokens: 1060000
+  wall_seconds: 900
+  domain: software-product

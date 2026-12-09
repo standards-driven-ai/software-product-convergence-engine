@@ -4,6 +4,6 @@ engine_uuid: 3aea950e-e283-4438-b8a5-a799ecc53d6a
 engine_slug: software-product
 engine_name: "Software Product"
 engine_purpose: "Makes a software product's decisions (what it is, which features are admitted, what it must do and what it costs) and does or assists the research behind them, for several products, each in its own directory."
-engine_version: "0.1.0"
-# Empty until the first standards package is signed, so a steward routes nothing here yet.
-produced_result_kinds: []
+engine_version: "0.2.0"
+# The result kind this engine produces: decision:2026-11-27-what-product-produces-and-its-bounds.
+produced_result_kinds: [use-case]
