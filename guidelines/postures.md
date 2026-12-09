@@ -2,9 +2,9 @@
 guideline_uuid: f631b6c0-cd15-4aa6-93d0-0130371bf1be
 guideline_slug: postures
 title: "Product Postures"
-record_schema_version: 1
+record_schema_version: 2
 standing: active
-related_records:
+governed_by:
   - {record_kind: decision, record_uuid: ace8b602-fae0-46c6-ba27-c956d969cc12, record_title: "Each product selects a posture; two ship, and a workspace may override them or add its own"}
 ---
 

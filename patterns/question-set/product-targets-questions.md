@@ -2,11 +2,11 @@
 pattern_uuid: 5a7632a3-ee2c-4599-9d9c-a153b782e867
 pattern_slug: product-targets-questions
 title: "Questions That Draw Out a Product's Targets"
-record_schema_version: 1
+record_schema_version: 2
 scope: repository
 standing: active
 pattern_type: question-set
-related_records:
+governed_by:
   - {record_kind: decision, record_uuid: 9159523c-612e-45af-bf24-a5b80f2ba06e, record_title: "A product states its own targets, run-cost ceiling, load and time to first version beside its posture"}
 ---
 

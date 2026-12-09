@@ -2,9 +2,9 @@
 guideline_uuid: fd6cefa2-6fb4-4b08-bbdc-9014f97c1c63
 guideline_slug: product-targets
 title: "A Product's Targets"
-record_schema_version: 1
+record_schema_version: 2
 standing: active
-related_records:
+governed_by:
   - {record_kind: decision, record_uuid: 9159523c-612e-45af-bf24-a5b80f2ba06e, record_title: "A product states its own targets, run-cost ceiling, load and time to first version beside its posture"}
 ---
 

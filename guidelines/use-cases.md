@@ -2,9 +2,9 @@
 guideline_uuid: 0cafe681-26be-436b-8008-6dda37d766b4
 guideline_slug: use-cases
 title: "Writing and Checking a Use Case"
-record_schema_version: 1
+record_schema_version: 2
 standing: active
-related_records:
+governed_by:
   - {record_kind: decision, record_uuid: 03346ff4-10f3-4a9b-b03b-c08e5ad6aba9, record_title: "A use case is precise enough that independent readers derive the same behaviour"}
 ---
 
