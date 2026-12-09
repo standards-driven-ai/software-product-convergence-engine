@@ -26,7 +26,7 @@ Until the bounds are in the manifest, a steward routing by result kind cannot se
 
 ## Context to Resume
 
-`decision:2026-11-27-what-product-produces-and-its-bounds` § Consequences names the bounds as manifest content. The kernel's engine identity (`artifact-types/registry.md` § Engine Identity) has no bounds field yet, so lint (`ENGINE_IDENTITY`) refuses one. Found by the review battery when `produced_result_kinds` was filled.
+The kernel's `decision:2026-11-26-engines-cite-only-the-kernel-and-selected-standards` § Consequences rules that the manifest gains `bounds`; `decision:2026-11-27-what-product-produces-and-its-bounds` § Challenge Statement names this engine's. The kernel's engine identity (`artifact-types/registry.md` § Engine Identity) has no bounds field yet, so lint (`ENGINE_IDENTITY`) refuses one. Found by the review battery when `produced_result_kinds` was filled.
 
 ## Intended Shape
 
