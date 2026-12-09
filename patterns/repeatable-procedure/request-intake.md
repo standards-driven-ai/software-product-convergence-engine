@@ -23,14 +23,14 @@ The steps a session of this engine carries out on every request that leads to a 
 1. **Record the request as received.** A routed request keeps a reference to the request it came from; a direct request is recorded as the member stated it.
 2. **Restate it as intent**, in the member's terms: who wants to be able to do what, and why, drawn out with `pattern:use-case-intent-questions`. Clarifying is done in place; it is not a result.
 3. **Answer each question from the product's records**, and ask the member only what none answers, each question with a proposal where the records support one (`guideline:intake` § Answering From the Records).
-4. **Turn every point the member has not settled into a question**, never an assumption. A question that blocks confirmation goes in the use case's Open Questions; one that changes nothing in it goes to the backlog (the `use-case` definition § Open Questions).
-5. **Write the use case** to the `use-case` definition, and check it per `guideline:use-cases` § The Checks.
-6. **Put it to the member for confirmation** once the battery passes. It is in force only once confirmed; the default confirming role is `product-manager` (`backlog/use-case-confirming-role.md`).
+4. **Turn every point the member has not settled into a question**, never an assumption (`guideline:intake` § No Requirement Is Invented). A question that blocks confirmation goes in the use case's Open Questions; one that changes nothing in it goes to the backlog (the `use-case` definition § Open Questions, at the version `guideline:use-cases` § The Definition It Conforms To pins).
+5. **Write the use case** to that definition, and check it per `guideline:use-cases` § The Checks.
+6. **Put it to the member for confirmation** once the battery passes. It is in force only once confirmed; the default confirming role is `product-manager` (`backlog:use-case-confirming-role`).
 
 ### A Supplied Use Case
 
-1. **Record its origin:** that a person supplied it, and which member, by `supplied_by_member_uuid`, never by name or contact detail.
-2. **Take it as having passed the definition's checks**, which its supplier runs; do not run them again.
+1. **Record its origin:** that a person supplied it, and which member, by the `use-case` definition's `supplied_by_member_uuid`, never by name or contact detail.
+2. **Take it as having passed the definition's checks**, which its supplier runs; do not run them again (why: `guideline:intake` § A Supplied Use Case).
 3. **Do not rewrite it silently.**
 
 ## Example
@@ -46,4 +46,4 @@ A member asks directly for borrowers to renew loans online.
 
 ## Conformance Question
 
-> Does the use case cite the request it came from among its Sources, and does every statement in it trace to that request, a supplied result or a ruling, with each unsettled point held as an open question rather than filled?
+> A use case written from a request: does it cite the recorded request among its Sources? A supplied use case: does it record its origin by `supplied_by_member_uuid`?

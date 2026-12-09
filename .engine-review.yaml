@@ -40,7 +40,7 @@ guardrails:
   hidden-choice: [all]
   external-claims: [all]
   standard-form: [records, guidance]
-  # This engine's own (guardrails/*.md).
+  # This engine's own guardrail records (guardrails/*.md).
   product-pattern-conformance: [records]
 
 # person: a member signs each Change before it merges, so guardrail:hidden-choice is held; none: nobody must, and it gates.

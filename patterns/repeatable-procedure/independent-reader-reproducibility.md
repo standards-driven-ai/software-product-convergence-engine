@@ -14,11 +14,11 @@ related_records:
 
 ## Applies To
 
-The reproducibility check this engine adds to the guardrail battery on a use case it writes or takes in (`guideline:use-cases` § The Checks): a model-run check that the use case is precise enough for independent readers to derive the same behaviour. The session producing the use case carries it out; the two readers are agents, paired on different models as the kernel's `guardrail:explain-back` pairs its readers. What it costs and misses is still open: `backlog/reproducibility-check-method.md`. Why: `decision:2026-11-27-a-use-case-is-precise-enough-to-reproduce-its-behaviour`.
+The reproducibility check this engine adds to the guardrail battery on a use case it writes or takes in (`guideline:use-cases` § The Checks): a model-run check that the use case is precise enough for independent readers to derive the same behaviour. The session producing the use case carries it out; the two readers are agents, paired on different models as the kernel's `guardrail:explain-back` pairs its readers. What it costs and misses is still open: `backlog:reproducibility-check-method`. Why: `decision:2026-11-27-a-use-case-is-precise-enough-to-reproduce-its-behaviour`.
 
 ## Shape
 
-1. **Give each reader only the use case**: no request, intent, conversation or other reader's output.
+1. **Give each reader only the use case**, and the standards they would build under: no request, intent, conversation or other reader's output.
 2. **Each reader restates** the use case's flows, its acceptance and quality criteria, and the order of steps wherever order changes the outcome.
 3. **Compare the two restatements**, item by item: each flow, each criterion, each stated order.
 4. **Trace every difference to the passage in the use case that allowed it.** Every difference is a defect in the use case.
@@ -28,7 +28,3 @@ The reproducibility check this engine adds to the guardrail battery on a use cas
 ## Example
 
 Reader A restates `AC-2` as "the due date of the renewed loan becomes 21 days after today"; reader B as "the due date moves 21 days later". The passage "its due date is extended by 21 days" allowed both. It is fixed to "its due date becomes 21 days after today", and the check runs again; both readers now restate it the same way, and no other difference remains, so the check passes.
-
-## Conformance Question
-
-> For a use case put to a member, did a reproducibility check with two readers on different models end with restatements that agree, every earlier difference fixed in the use case's text rather than by choosing a reader's version?

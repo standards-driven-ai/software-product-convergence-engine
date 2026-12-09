@@ -19,3 +19,4 @@ This engine's patterns: the shapes a session applies when it writes something an
 | `pattern:product-targets-questions` | Questions That Draw Out a Product's Targets |
 | `pattern:independent-reader-reproducibility` | Checking a Use Case by Two Independent Readers |
 | `pattern:request-intake` | Taking In a Request |
+| `pattern:posture-debt-item` | A Posture Debt Item |

@@ -17,12 +17,14 @@ Does every instance of one of this engine's patterns that the change adds or alt
 
 ### Checklist
 
-- **Find the instances.** Each added or changed instance of a pattern below, at the home the pattern's Applies To names. An instance the change does not touch is not reviewed.
+- **Find the instances.** Each added or changed instance of a pattern below, where the line below places it. An instance the change does not touch is not reviewed.
 - **Ask each its pattern's Conformance Question**, answered from the instance and the pattern alone, with the pattern read as it stands in the change:
   - a posture entry, in a postures registry such as `registries/postures.md`: `pattern:posture-entry`;
   - `products/{product_slug}/posture.yaml`: `pattern:product-posture-file`;
   - `products/{product_slug}/targets.yaml`: `pattern:product-targets-file`;
-  - a use case under `use-cases/`, with the sources it cites: `pattern:request-intake`.
+  - a backlog item with `categories: [debt]` taken under a product's posture: `pattern:posture-debt-item`;
+  - a use case this engine produced from a request or took in as supplied, with the sources it cites: `pattern:request-intake`.
+- **Not covered:** `pattern:use-case-intent-questions`, `pattern:product-targets-questions` and `pattern:independent-reader-reproducibility` have no Conformance Question, because their runs leave no record a check can read (`backlog:check-the-asking-once-it-is-recorded`).
 - **A changed pattern** is checked against its instances in the repository too: an instance that answered yes before the change and no after it is a finding on the pattern's change, unless the change updates the instance.
 
 ### Findings

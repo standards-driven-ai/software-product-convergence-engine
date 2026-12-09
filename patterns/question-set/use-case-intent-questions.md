@@ -15,7 +15,7 @@ related_records:
 
 ## Applies To
 
-The questions that turn one request into the intent a use case is written from, at step 2 of `pattern:request-intake`. They are put to the member whose request it is (for a routed request, the member the request came from), about the one goal the request asks for. A question a product's record already answers is not put; which questions reach the member, and what each proposes, is `guideline:intake`. Why: `decision:2026-11-27-product-takes-in-a-members-intent`.
+The questions that draw out what a use case is written from: questions 1 to 3 restate the request as intent, at step 2 of `pattern:request-intake`; questions 4 to 11 draw out the behaviour the use case states, before it is written at step 5. They are put to the member whose request it is (for a routed request, the member the request came from), about the one goal the request asks for. Which questions reach the member, and what each proposes, is `guideline:intake` § Answering From the Records. Why: `decision:2026-11-27-product-takes-in-a-members-intent`, `decision:2026-12-09-product-states-its-procedures-questions-and-file-shapes-as-patterns`.
 
 ## Shape
 
@@ -40,11 +40,11 @@ The questions that turn one request into the intent a use case is written from, 
 | 10 | Is anything required of how it is built, and why? | Constraints | A requirement with no reason: what does it protect? |
 | 11 | What is left out for now, what would bring it back, and what happens meanwhile? | Out of Scope | None |
 
-The `Fills` column names the `use-case` definition's parts.
+The `Fills` column names the parts of the `use-case` definition (§ Parts), at the version `guideline:use-cases` § The Definition It Conforms To pins.
 
 ### When the Asking Is Done
 
-The asking is done when every statement the use case will hold has a source (the request, a supplied result or a ruling) and every point still unsettled is an open question naming what it affects (the `use-case` definition § Sources, § Open Questions).
+The asking is done when every statement the use case will hold has a source (the request, a supplied result or a ruling) and every point still unsettled is an open question naming what it affects (the same definition's § Sources and § Open Questions).
 
 ## Example
 

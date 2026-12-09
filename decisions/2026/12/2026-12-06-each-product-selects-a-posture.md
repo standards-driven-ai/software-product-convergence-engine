@@ -13,7 +13,7 @@ ratified: {member_uuid: d34b098e-07cd-4331-9010-6bf509f0f0dc, capability: ratify
 
 ## Challenge Statement
 
-The same group builds products at different stages. One may be meant to last for years; another may be a test of whether anyone wants an idea at all. Work right for the first wastes money on the second, and work right for the second fails the first. Without a stated posture, two sessions given the same request for a product would weigh care against speed differently, and intake (`guideline:intake` § One Intake, Whichever Way the Request Arrives, step 4) would have nothing to say which trade-offs a member would accept.
+The same group builds products at different stages. One may be meant to last for years; another may be a test of whether anyone wants an idea at all. Work right for the first wastes money on the second, and work right for the second fails the first. Without a stated posture, two sessions given the same request for a product would weigh care against speed differently, and intake (`guideline:intake` § Answering From the Records) would have nothing to say which trade-offs a member would accept.
 
 ## Decision
 
@@ -112,7 +112,7 @@ Each trade-off, such as speed against care, is an aspect set on its own, and a p
 
 ## Consequences
 
-- Intake (`guideline:intake` § One Intake, Whichever Way the Request Arrives, step 4) reads the product's posture.
+- Intake (`guideline:intake` § Answering From the Records) reads the product's posture.
 - A product's records gain `products/{product_slug}/posture.yaml`, and, under `experimental` or any posture that allows what `long-term` does not, one debt backlog item per shortcut taken (`guideline:postures` § Recording Posture Debt).
 - `registry:postures` holds a summary table and one section per posture; a workspace that defines postures holds a registry of its own in the same shape, backed by its own Decision.
 

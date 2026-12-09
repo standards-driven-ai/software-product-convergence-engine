@@ -21,7 +21,7 @@ How a product states the numbers every engine working on it needs before choosin
 ## Stating and Changing Them
 
 1. **The member who selects the product's posture states them**, and may change them at any time; the commit that changes them states the reason.
-2. **Every field is asked as a closed question**, by `pattern:product-targets-questions`. An answer without a number is asked again, never estimated.
+2. **Every field is asked as a closed question**, by `pattern:product-targets-questions`.
 3. **With a field missing, nothing assumes it:** a choice that depends on it is put to the member as a question.
 4. **A change is an input change for every engine that relied on them,** which reviews what it chose from them by its own standards.
 
@@ -29,4 +29,4 @@ How a product states the numbers every engine working on it needs before choosin
 
 Every engine working on the product reads the file where its standards depend on any of these numbers, and chooses within them. No engine writes to it.
 
-Nothing yet checks a product's targets file, which lives in a workspace: `backlog/check-product-records-where-they-live.md`.
+`guardrail:product-pattern-conformance` cannot reach a product's targets file, which lives in a workspace, and the pinned kernel's `engine-lint` does not read it: `backlog:check-product-records-where-they-live`.

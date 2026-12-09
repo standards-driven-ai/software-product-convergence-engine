@@ -8,7 +8,7 @@ backlog_item_status: open
 categories: [improvement]
 discovered_on: 2026-12-09
 discovered_by: "Converting guidelines to patterns, 2026-12-09"
-trigger: "A second engine writes its intake as a repeatable-procedure pattern (design's use-case intake, after its app standards import merges)"
+trigger: "A second engine writes its intake as a repeatable-procedure pattern"
 concerns: [session-conduct]
 related_records:
   - {record_kind: pattern, record_uuid: 7c2d9cf5-300b-4d2a-8008-d82339a59fe5, record_title: "Taking In a Request"}
@@ -18,16 +18,16 @@ related_records:
 
 ## What
 
-`pattern:request-intake` takes a request in: record it as received, restate it, answer from records before asking, never invent, write, check, confirm. Design's use-case intake and implementation's design intake follow the same skeleton with their own checks.
+`pattern:request-intake` takes a request in: record it as received, restate it, answer from records before asking, never invent, write, check, confirm. Only the writing and checking are specific to a use case; the rest is how any engine takes in an input.
 
 ## Why It Matters
 
-The skeleton is where engines converge or diverge on the same request; three wordings of it invite three behaviours.
+Once a second engine states its intake, two wordings of one skeleton invite two behaviours on the same request.
 
 ## Context to Resume
 
-- Design's intake sits in a guideline a staged import also changes; its conversion waits for that import to merge.
-- The kernel request record is planned to hold a request's intents and intake attestations (`decision:2026-11-27-product-takes-in-a-members-intent`).
+- An engine cites only the kernel and the standards it selects (`decision:2026-11-26-engines-cite-only-the-kernel-and-selected-standards`), so a shared skeleton lives in the kernel.
+- The kernel plans a request record holding a request's intents and intake attestations: `backlog:request-record`.
 
 ## Intended Shape
 

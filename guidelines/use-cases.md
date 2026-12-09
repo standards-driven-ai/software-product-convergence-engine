@@ -42,6 +42,6 @@ Every use case conforms to the `use-case` definition, version 0.1.0, cited by pa
 
 The full guardrail battery runs on every result this engine produces, each applicable guardrail in it, the definition's checks included (definition § Checks). It runs once this engine completes its portion of a request and before this engine's branch merges to the request branch (the request branch is what merges to main). A result is fully settled and checked before it passes to another engine or is committed. The one check this engine adds:
 
-- **Reproducibility**, a model-run check that two independent readers given only the use case derive the same flows, criteria and order, carried out by `pattern:independent-reader-reproducibility`. Its cost and what it misses are still to be measured: `backlog/reproducibility-check-method.md`.
+- **Reproducibility**, a model-run check that two independent readers given only the use case derive the same flows, criteria and order, carried out by `pattern:independent-reader-reproducibility`. Its cost and what it misses are still to be measured: `backlog:reproducibility-check-method`.
 
 A use case is put to the member for confirmation only after the battery passes.
