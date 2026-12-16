@@ -27,7 +27,7 @@ A rule that is set aside whenever it is inconvenient stops being followed when i
 ## Context to Resume
 
 - `decision:2026-11-27-product-takes-in-a-members-intent` takes intent in through a steward or directly, and `pattern:request-intake` covers every way a request arrives (routed, direct, supplied); neither addresses agreeing a plan.
-- The same line is in the kernel's engine scaffold template (`templates/engine-repository/CLAUDE.md.tmpl` at the kernel commit this engine pins), from which each engine's `CLAUDE.md` is generated; on 2026-12-15 it was also found in the kernel's own `CLAUDE.md` and in Software Design's and Software Implementation's. The scaffold is the kernel's (`guideline:repository-routing` in the kernel), so the fix is made there once and migrated into each engine; this item holds the gap for this engine until it is.
+- The same line is in the kernel's engine scaffold template (`templates/engine-repository/CLAUDE.md.tmpl` at the kernel commit this engine pins), from which each engine's `CLAUDE.md` is generated. The scaffold is the kernel's (`guideline:repository-routing` in the kernel), so the fix is made there once and migrated into each engine; this item holds the gap for this engine until it is.
 - The kernel's `guideline:session-conduct` § Acting on Intent says that in a chain, intent travels with the request; option 1 below follows it.
 - Options:
   1. A routed request carries its plan, agreed at the steward, and the session states any departure from it back to the steward.

@@ -42,8 +42,8 @@ Too costly and the engine is slower than writing by hand; misses that are never 
 - Running the battery in chunks, one use case at a time, is a post-launch optimization, not part of this item.
 - Open: what happens when rounds of `pattern:independent-reader-reproducibility` never reach agreement, for example a difference that comes from a reader's model rather than the text; one option is to put the difference to the member.
 - **Defined target:** a cost per use case for this check and for the full battery, with fresh and cached tokens and time kept apart, measured over at least the next few use cases; every difference recorded with its cause (the text, or a reader's model); and a ruling from the maintainer on whether the cost is acceptable, or which change to make (cheaper readers, chunked runs, or running the check only on changed parts).
-- **Known gap meanwhile:** the check runs on every use case at its current cost; the one measurement above is the only evidence, and it does not cover the full battery. The full battery, which a use case must pass before it is put to the member, was not run on those five use cases.
+- **Known gap meanwhile:** the check runs on every use case at its current cost; the one measurement above is the only evidence, and it does not cover the full battery. The full battery, which a use case must pass before it is put to the member (`guideline:use-cases` § The Checks), was not run on those five use cases.
 
 ## Intended Shape
 
-The measurements above extended to the full battery and to more use cases, reported to the maintainer with a recommendation, and the maintainer's ruling recorded in a new Decision that supersedes or amends `decision:2026-11-27-a-use-case-is-precise-enough-to-reproduce-its-behaviour`; its rule then goes in `guideline:use-cases` § The Checks.
+The measurements above extended to the full battery and to more use cases, reported to the maintainer with a recommendation, and the maintainer's ruling placed in `guideline:use-cases` § The Checks, backed by a new Decision that revises `decision:2026-11-27-a-use-case-is-precise-enough-to-reproduce-its-behaviour`.
