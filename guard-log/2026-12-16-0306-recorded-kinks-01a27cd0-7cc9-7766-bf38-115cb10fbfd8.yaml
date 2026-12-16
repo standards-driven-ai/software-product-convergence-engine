@@ -1,0 +1,49 @@
+# A review-battery run (guideline:review-battery § Run Log). Written by `engine-review new-run-log`; add each catch
+# (a finding that led to a change) before committing, then never edit it.
+run_log_uuid: 01a27cd0-7cc9-7766-bf38-115cb10fbfd8
+ran_at: 2026-12-16T03:06:00Z
+branch: recorded-kinks
+mode: agentic
+reviewed_head: 542905b705c3e4444da22776c10bf0d991cca1a4
+lint:
+  findings: {}
+guardrails:
+  ran:
+  - decision-retrospective
+  - explain-back
+  - external-claims
+  - intake-completeness
+  - privacy-and-forbidden-names
+  - product-pattern-conformance
+  - ratification-backing
+  - reference-integrity
+  - reference-semantics
+  - ruling-conformance
+  - standard-form
+  - standards-conformance
+  - token-efficiency
+  - versioning-semantics
+  not_applicable:
+  - hidden-choice
+catches:
+  - {by: token-efficiency, class: advisory, note: "'Category: gap.' repeated the categories header; removed"}
+  - {by: standards-conformance, class: violation, note: "same repetition; removed"}
+  - {by: standards-conformance, class: violation, note: "workspace-battery gap uncited; cites backlog:check-product-records-where-they-live"}
+  - {by: standards-conformance, class: escalation, note: "fixes owned by the kernel scaffold and the standards module have no item there; put to the maintainer"}
+  - {by: standards-conformance, class: escalation, note: "what a fired trigger holds; trigger rewritten to a forward condition, the general question put to the maintainer"}
+  - {by: standards-conformance, class: advisory, note: "source-types trigger named a past event; now the next use case"}
+  - {by: reference-integrity, class: violation, note: "'follows the version it pins' wrong for the use-case definition; cites guideline:use-cases and backlog:pin-the-use-case-definition"}
+  - {by: reference-integrity, class: advisory, note: "request-home item now cites the kernel's pattern:citation-form § A member's statement"}
+  - {by: reference-integrity, class: advisory, note: "request-intake covers three ways in, not two; reworded"}
+  - {by: reference-semantics, class: violation, note: "use-case definition cited without a version; cited at 0.1.0"}
+  - {by: external-claims, class: violation, note: "'every engine's CLAUDE.md' unbacked; narrowed to the scaffold and the engines checked"}
+  - {by: external-claims, class: violation, note: "use-case definition cited without a version; same fix"}
+  - {by: external-claims, class: escalation, note: "session accounts of a workspace run as external facts; token figures marked self-reported, question put to the maintainer"}
+  - {by: ruling-conformance, class: violation, note: "source-types gap meanwhile filled a gap without its owner; now an open question or an Assumption"}
+  - {by: ruling-conformance, class: violation, note: "request-home gap meanwhile let sessions pick a home; now recorded as an Assumption, interim home ruled by a revising Decision"}
+  - {by: ruling-conformance, class: violation, note: "ruling planned inside a ratified Decision's revisit; now a new revising Decision"}
+  - {by: ruling-conformance, class: escalation, note: "plan-first gap meanwhile set the agreement aside; reworded so the agreement stands until ruled, put to the maintainer"}
+  - {by: decision-retrospective, class: violation, note: "source-types change not routed to the standards repository; put to the maintainer"}
+  - {by: decision-retrospective, class: advisory, note: "plan-first item now cites the kernel's guideline:session-conduct § Acting on Intent"}
+  - {by: intake-completeness, class: violation, note: "asks not listed with states; description rewritten"}
+  - {by: intake-completeness, class: violation, note: "questions listed no owners checked; Q-P1 and Q-P2 dropped as answered by owners, others cite them"}

@@ -46,4 +46,4 @@ Too costly and the engine is slower than writing by hand; misses that are never 
 
 ## Intended Shape
 
-The measurements above extended to the full battery and to more use cases, reported to the maintainer with a recommendation, and the maintainer's ruling recorded in a new Decision that revises `decision:2026-11-27-a-use-case-is-precise-enough-to-reproduce-its-behaviour`, with its rule in `guideline:use-cases` § The Checks.
+The measurements above extended to the full battery and to more use cases, reported to the maintainer with a recommendation, and the maintainer's ruling recorded in a new Decision that supersedes or amends `decision:2026-11-27-a-use-case-is-precise-enough-to-reproduce-its-behaviour`; its rule then goes in `guideline:use-cases` § The Checks.
