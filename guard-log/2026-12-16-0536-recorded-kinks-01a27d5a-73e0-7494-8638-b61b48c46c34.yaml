@@ -1,0 +1,33 @@
+# A review-battery run (guideline:review-battery § Run Log). Written by `engine-review new-run-log`; add each catch
+# (a finding that led to a change) before committing, then never edit it.
+run_log_uuid: 01a27d5a-73e0-7494-8638-b61b48c46c34
+ran_at: 2026-12-16T05:36:00Z
+branch: recorded-kinks
+mode: agentic
+reviewed_head: 8bc371a754f483f4ebb415dc8e865ea527276768
+reviewed_since: cb48ae2f92e35df2bccde1dcff8242c27e135119
+lint:
+  findings:
+    DECISION_PRINCIPLES: 1
+guardrails:
+  ran:
+  - decision-retrospective
+  - explain-back
+  - external-claims
+  - intake-completeness
+  - privacy-and-forbidden-names
+  - product-pattern-conformance
+  - ratification-backing
+  - reference-integrity
+  - reference-semantics
+  - ruling-conformance
+  - standard-form
+  - standards-conformance
+  - token-efficiency
+  - versioning-semantics
+  not_applicable:
+  - hidden-choice
+catches:
+  - {by: external-claims, class: violation, note: "plan-first ruling cited with no record; cited by its steward request"}
+  - {by: ruling-conformance, class: violation, note: "reader-model exception stated as a rule; cites the reproducibility pattern, case left open"}
+  - {by: intake-completeness, class: violation, note: "Requested row marked done for a measured cost the rulings removed; row restated"}
