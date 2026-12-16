@@ -1,0 +1,31 @@
+# A review-battery run (guideline:review-battery § Run Log). Written by `engine-review new-run-log`; add each catch
+# (a finding that led to a change) before committing, then never edit it.
+run_log_uuid: 01a27ce7-dae6-7466-98cf-39240feb8c44
+ran_at: 2026-12-16T03:31:00Z
+branch: recorded-kinks
+mode: agentic
+reviewed_head: cb48ae2f92e35df2bccde1dcff8242c27e135119
+reviewed_since: 745ea6dc493e403d793fcab6ee1ba684ba1425e3
+lint:
+  findings:
+    DECISION_PRINCIPLES: 1
+guardrails:
+  ran:
+  - decision-retrospective
+  - explain-back
+  - external-claims
+  - intake-completeness
+  - privacy-and-forbidden-names
+  - product-pattern-conformance
+  - ratification-backing
+  - reference-integrity
+  - reference-semantics
+  - ruling-conformance
+  - standard-form
+  - standards-conformance
+  - token-efficiency
+  - versioning-semantics
+  not_applicable:
+  - hidden-choice
+catches:
+  - {by: external-claims, class: violation, note: "standards item cited at an unmerged commit as on an unmerged branch; cited by its pull request, dated"}

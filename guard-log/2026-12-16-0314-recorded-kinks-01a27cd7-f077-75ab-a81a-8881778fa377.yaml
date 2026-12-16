@@ -1,0 +1,37 @@
+# A review-battery run (guideline:review-battery § Run Log). Written by `engine-review new-run-log`; add each catch
+# (a finding that led to a change) before committing, then never edit it.
+run_log_uuid: 01a27cd7-f077-75ab-a81a-8881778fa377
+ran_at: 2026-12-16T03:14:00Z
+branch: recorded-kinks
+mode: agentic
+reviewed_head: 745ea6dc493e403d793fcab6ee1ba684ba1425e3
+reviewed_since: 542905b705c3e4444da22776c10bf0d991cca1a4
+lint:
+  findings: {}
+guardrails:
+  ran:
+  - decision-retrospective
+  - explain-back
+  - external-claims
+  - intake-completeness
+  - privacy-and-forbidden-names
+  - product-pattern-conformance
+  - ratification-backing
+  - reference-integrity
+  - reference-semantics
+  - ruling-conformance
+  - standard-form
+  - standards-conformance
+  - token-efficiency
+  - versioning-semantics
+  not_applicable:
+  - hidden-choice
+catches:
+  - {by: reference-integrity, class: violation, note: "battery rule restated without its owner; cites guideline:use-cases § The Checks"}
+  - {by: reference-semantics, class: violation, note: "engine CLAUDE.md files dated by read day; clause dropped"}
+  - {by: intake-completeness, class: violation, note: "Q-P2 listed no owners checked; owners named"}
+  - {by: decision-retrospective, class: violation, note: "source-types change still not routed to the standards repository; open, Q-P1"}
+  - {by: external-claims, class: escalation, note: "session observations as external facts; Q-P4"}
+  - {by: standards-conformance, class: escalation, note: "fixes owned elsewhere wait only here; Q-P1"}
+  - {by: ruling-conformance, class: advisory, note: "'amends' not in the vocabulary; now 'revises'"}
+  - {by: standards-conformance, class: advisory, note: "fired-trigger question missing from the description; added as Q-P5"}
