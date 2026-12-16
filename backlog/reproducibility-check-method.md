@@ -8,7 +8,7 @@ backlog_item_status: open
 categories: [gap]
 discovered_on: 2026-11-27
 discovered_by: "Writing the engine's first standards, 2026-11-27"
-trigger: "The next use cases written under these standards with the full battery run over them; the first trigger fired on 2026-12-09"
+trigger: "ready"
 concerns: [guardrails]
 related_records:
   - {record_kind: decision, record_uuid: 03346ff4-10f3-4a9b-b03b-c08e5ad6aba9, record_title: "A use case is precise enough that independent readers derive the same behaviour"}
@@ -28,22 +28,14 @@ Too costly and the engine is slower than writing by hand; misses that are never 
 
 - Ruled 2026-11-27: the full battery, this check included, runs on every result once this engine completes its portion of a request and before its branch merges to the request branch. The readers are Haiku and Sonnet, per the kernel's explain-back guardrail.
 - Measurement that costs tokens or time is an advanced opt-in; this engine has opted in (2026-11-26).
-- **The trigger fired on 2026-12-09**, when the first use cases were written under these standards: five use cases for a small product, written in a workspace by a routed session. Tokens per run, as the agents reported them in their hand-backs (self-reported, not independently measured), covering all five use cases together:
-
-  | Run | Model | Tokens |
-  | --- | --- | --- |
-  | Blind reader A (this check) | Haiku | about 82k |
-  | Blind reader B (this check) | Sonnet | about 77k |
-  | Closed-question form checks (not this check) | Sonnet | about 63k |
-  | Closed-question source checks (not this check) | Sonnet | about 91k |
-
-  So this check cost about 159k tokens for five use cases, roughly 32k per use case, against about 154k for the closed-question checks beside it. Fresh and cached tokens were not separated, time was not recorded, and the rest of the battery was not run, because the kernel's review battery cannot yet run over results kept in a workspace (recorded here as `backlog:check-product-records-where-they-live`; a kernel gap this measurement depends on), so this check's share of a full run is unknown.
-- **Differences the two readers surfaced, each fixed in the use case:** which error is reported first when several apply (two use cases); how a special case affects a sequence rule; which values an ordering step reads; whether a correction recomputes a derived value; recording the same value twice; and an unstated hint that names are unique. Each was settled by rewording the use case; none was traced to a reader's model. The readers otherwise agreed.
+- **What a measurement must separate:** this check's two readers each read the whole use case, so its cost grows with the length of the use case and sits beside the closed-question checks, which read the same use case again. A measurement reports this check's share apart from theirs, and fresh tokens apart from cached ones.
+- **Kinds of difference two readers can surface:** which error is reported first when several apply; how a special case affects a sequence rule; which values an ordering step reads; whether a correction recomputes a derived value; a value recorded twice; an unstated assumption, such as that names are unique. Each is settled by rewording the use case unless it comes from a reader's model.
+- The full battery cannot yet run over results kept in a workspace (`backlog:check-product-records-where-they-live`; a kernel gap), so a measurement of the full battery waits on it.
 - Running the battery in chunks, one use case at a time, is a post-launch optimization, not part of this item.
 - Open: what happens when rounds of `pattern:independent-reader-reproducibility` never reach agreement, for example a difference that comes from a reader's model rather than the text; one option is to put the difference to the member.
-- **Defined target:** a cost per use case for this check and for the full battery, with fresh and cached tokens and time kept apart, measured over at least the next few use cases; every difference recorded with its cause (the text, or a reader's model); and a ruling from the maintainer on whether the cost is acceptable, or which change to make (cheaper readers, chunked runs, or running the check only on changed parts).
-- **Known gap meanwhile:** the check runs on every use case at its current cost; the one measurement above is the only evidence, and it does not cover the full battery. The full battery, which a use case must pass before it is put to the member (`guideline:use-cases` § The Checks), was not run on those five use cases.
+- **Defined target:** a cost per use case for this check and for the full battery, with fresh and cached tokens and time kept apart, measured over several use cases; every difference recorded with its cause (the text, or a reader's model); and a ruling from the maintainer on whether the cost is acceptable, or which change to make (cheaper readers, chunked runs, or running the check only on changed parts).
+- **Known gap meanwhile:** the check runs on every use case at a cost no one has measured independently, and the full battery, which a use case must pass before it is put to the member (`guideline:use-cases` § The Checks), cannot yet run where use cases live.
 
 ## Intended Shape
 
-The measurements above extended to the full battery and to more use cases, reported to the maintainer with a recommendation, and the maintainer's ruling placed in `guideline:use-cases` § The Checks, backed by a new Decision that revises `decision:2026-11-27-a-use-case-is-precise-enough-to-reproduce-its-behaviour`.
+Measurements of this check and of the full battery over several use cases, reported to the maintainer with a recommendation, and the maintainer's ruling placed in `guideline:use-cases` § The Checks, backed by a new Decision that revises `decision:2026-11-27-a-use-case-is-precise-enough-to-reproduce-its-behaviour`.

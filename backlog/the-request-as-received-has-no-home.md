@@ -23,7 +23,7 @@ Step 1 of `pattern:request-intake` says to record the request as received, and t
 
 ## Why It Matters
 
-The `use-case` definition, version 0.1.0 (`guideline:use-cases` § The Definition It Conforms To), requires every statement to cite a source, and a request is the first source a use case cites. With no home, a session either invents one, which is what happened on the first routed request, or cites the request in a form no check can resolve. Two sessions given the same request then record it in different places.
+The `use-case` definition, version 0.1.0 (`guideline:use-cases` § The Definition It Conforms To), requires every statement to cite a source, and a request is the first source a use case cites. With no home, a session either invents one or cites the request in a form no check can resolve. Two sessions given the same request then record it in different places.
 
 ## Context to Resume
 
